@@ -1,1 +1,1 @@
-# personal-finance-and-expense-tracker
+# Personal Finance & Expense Tracker
